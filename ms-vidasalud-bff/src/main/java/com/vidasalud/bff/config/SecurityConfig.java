@@ -34,6 +34,10 @@ public class SecurityConfig {
     @Value("${azure.audience}")
     private String audience;
 
+    // Origenes del frontend permitidos por CORS (separados por coma). Variable: VIDASALUD_CORS_ALLOWED_ORIGINS
+    @Value("${vidasalud.cors.allowed-origins:http://localhost:5173}")
+    private List<String> allowedOrigins;
+
     // Origenes del frontend permitidos por CORS (separados por coma). Se configura con VIDASALUD_CORS_ALLOWED_ORIGINS.
     @Value("${vidasalud.cors.allowed-origins:http://localhost:5173}")
     private List<String> allowedOrigins;
